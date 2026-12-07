@@ -21,6 +21,7 @@
 * **Scripting & Plugins:** Python 3.11
 * **Platform:** Windows (x64)
 
+
 ---
 
 ## 🚀 Roadmap (v1.0 Beta)
